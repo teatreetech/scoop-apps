@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "description": "Record PC audio (system + optional mic) to Opus and upload it via WebDAV",
+  "homepage": "https://github.com/stephdenman/scoop-apps",
+  "license": "MIT",
+  "url": "https://github.com/stephdenman/scoop-apps/releases/download/audio-recorder-v0.1.0/audio-recorder.exe",
+  "hash": "a331531c1f84646149e70e6b9d48f5a22cdfa71eec4712b198aa96aded5680e4",
+  "depends": "ffmpeg",
+  "bin": "audio-recorder.exe",
+  "persist": [
+    "config.json"
+  ]
+}

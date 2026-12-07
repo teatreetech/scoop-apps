@@ -6,7 +6,7 @@ releases in this repo, so the manifests' download URLs stay here too.
 ## Use
 
 ```
-scoop bucket add scoop-apps https://github.com/stephdenman/scoop-apps
+scoop bucket add ttt-apps https://github.com/teatreetech/scoop-apps
 scoop install <app>
 ```
 
